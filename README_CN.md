@@ -18,9 +18,9 @@ xattr -r -d com.apple.quarantine '/Applications/YourApp.app'
 
 ## 演示视频
 
-[![观看 Unquarantine 演示视频](assets/demo-poster.png)](assets/demo.mp4)
 
-> 点击上方封面图查看完整带讲解的演示视频（[`assets/demo.mp4`](assets/demo.mp4) · [直链播放/下载](https://github.com/tobemaster56/unquarantine/raw/main/assets/demo.mp4)）。
+https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
+
 
 ---
 
