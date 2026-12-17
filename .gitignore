@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+.build/
+*.zip
+*.dmg
+
+# macOS clutter
+.DS_Store
+*.log
+
+# Xcode / SwiftPM
+.swiftpm/
+xcuserdata/
+*.xcworkspace/xcuserdata/
