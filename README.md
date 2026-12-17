@@ -16,6 +16,14 @@ and launch the app in one click.
 
 ---
 
+## Demo
+
+[![Watch Unquarantine Demo Video](assets/demo-poster.png)](assets/demo.mp4)
+
+> Click the preview above to watch the full demo with narration ([`assets/demo.mp4`](assets/demo.mp4) · [Direct MP4](https://github.com/tobemaster56/unquarantine/raw/main/assets/demo.mp4)).
+
+---
+
 ## Features
 
 - **Real-time Gatekeeper Detection (Zero Polling, No Accessibility / FDA Needed)**  

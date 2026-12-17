@@ -16,6 +16,14 @@ xattr -r -d com.apple.quarantine '/Applications/YourApp.app'
 
 ---
 
+## 演示视频
+
+[![观看 Unquarantine 演示视频](assets/demo-poster.png)](assets/demo.mp4)
+
+> 点击上方封面图查看完整带讲解的演示视频（[`assets/demo.mp4`](assets/demo.mp4) · [直链播放/下载](https://github.com/tobemaster56/unquarantine/raw/main/assets/demo.mp4)）。
+
+---
+
 ## 核心特性
 
 - **实时监听，零轮询、零辅助功能权限**  
