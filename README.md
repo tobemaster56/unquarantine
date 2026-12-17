@@ -54,7 +54,21 @@ https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
 
 ## Installation
 
-### Option 1: Download Prebuilt Release
+### Option 1: Homebrew (Recommended)
+
+```bash
+brew install --cask tobemaster56/tap/unquarantine
+```
+
+> The Cask automatically removes `com.apple.quarantine` from `Unquarantine.app` after installation. Just open **Unquarantine** from `/Applications` and follow the floating guide to grant **App Management** permission.
+
+To upgrade later:
+
+```bash
+brew upgrade --cask tobemaster56/tap/unquarantine
+```
+
+### Option 2: Download Prebuilt Release
 
 1. Download `Unquarantine-universal.zip` from [GitHub Releases](https://github.com/tobemaster56/unquarantine/releases).
 2. Unzip and move `Unquarantine.app` to `/Applications`.
@@ -65,7 +79,7 @@ https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
    ```
 4. Follow the floating onboarding window to drag `Unquarantine.app` into **System Settings → Privacy & Security → App Management**.
 
-### Option 2: Build & Install from Source
+### Option 3: Build & Install from Source
 
 Requires Xcode Command Line Tools (`xcode-select --install`).
 
@@ -114,6 +128,16 @@ Unquarantine correlates path + verifies xattr & spctl
 ---
 
 ## Uninstall
+
+If installed via Homebrew:
+
+```bash
+brew uninstall --cask unquarantine
+# Or also remove LaunchAgent and log files:
+brew uninstall --cask --zap unquarantine
+```
+
+If installed from source or manual download:
 
 ```bash
 ./uninstall.sh

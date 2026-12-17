@@ -56,7 +56,21 @@ https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
 
 ## 安装与使用
 
-### 方式一：直接下载预编译版本
+### 方式一：Homebrew 安装（推荐）
+
+```bash
+brew install --cask tobemaster56/tap/unquarantine
+```
+
+> Cask 会在安装后自动为 `Unquarantine.app` 清除隔离属性，装完直接打开应用，按悬浮引导窗拖入 **系统设置 → 隐私与安全性 → App 管理** 即可使用。
+
+后续更新：
+
+```bash
+brew upgrade --cask tobemaster56/tap/unquarantine
+```
+
+### 方式二：直接下载预编译版本
 
 1. 前往 [GitHub Releases](https://github.com/tobemaster56/unquarantine/releases) 下载 `Unquarantine-universal.zip`。
 2. 解压后将 `Unquarantine.app` 拖入 `/Applications`。
@@ -67,7 +81,7 @@ https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
    ```
 4. 按弹出的引导窗，打开「App 管理」并将虚线框内的 `Unquarantine.app` 图标拖入右侧列表完成授权。
 
-### 方式二：源码构建与安装
+### 方式三：源码构建与安装
 
 需已安装 Xcode Command Line Tools（`xcode-select --install`）：
 
@@ -118,6 +132,16 @@ Unquarantine 关联路径并校验 xattr 与 spctl 状态
 ---
 
 ## 卸载
+
+如果通过 Homebrew 安装：
+
+```bash
+brew uninstall --cask unquarantine
+# 如需一并清理开机启动项与日志：
+brew uninstall --cask --zap unquarantine
+```
+
+如果通过源码或手动安装：
 
 ```bash
 ./uninstall.sh
