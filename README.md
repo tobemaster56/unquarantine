@@ -18,9 +18,7 @@ and launch the app in one click.
 
 ## Demo
 
-[![Watch Unquarantine Demo Video](assets/demo-poster.png)](assets/demo.mp4)
-
-> Click the preview above to watch the full demo with narration ([`assets/demo.mp4`](assets/demo.mp4) · [Direct MP4](https://github.com/tobemaster56/unquarantine/raw/main/assets/demo.mp4)).
+https://github.com/user-attachments/assets/798fe2ce-472c-4696-a6f1-750081bae28a
 
 ---
 
